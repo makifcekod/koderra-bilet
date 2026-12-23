@@ -1,0 +1,35 @@
+name: koderra_bilet
+description: Koderra Bilet - etkinlik biletleme ve kapı kontrol sistemi. Koderra Yazılım ve Bilişim Hizmetleri
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  material_ui: ^1.1.0
+  http: ^1.7.0
+  cryptography: ^2.9.0
+  crypto: ^3.0.8
+  shared_preferences: ^2.5.6
+  pdf: ^3.14.0
+  printing: ^6.0.0
+  qr_flutter: ^4.1.0
+  mobile_scanner: ^7.5.1
+  file_picker: ^13.6.3
+  intl: ^0.20.3
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/

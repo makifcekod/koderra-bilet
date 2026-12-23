@@ -1,0 +1,8 @@
+dist/
+gizli/
+uygulama/build/
+uygulama/.dart_tool/
+uygulama/android/
+uygulama/windows/
+uygulama/*.iml
+uygulama/.idea/
